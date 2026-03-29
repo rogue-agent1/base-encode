@@ -1,8 +1,14 @@
 # base-encode
-Multi-base encoder/decoder (base16/32/64/85/url64). Zero deps.
+
+Base16/32/64/85 encoder/decoder
+
 ## Usage
+
 ```bash
-python3 base_encode.py encode "hello" -f b64
-python3 base_encode.py decode "aGVsbG8=" -f b64
-python3 base_encode.py all "hello world"
+python3 base_encode.py --help
 ```
+
+## Features
+
+- Zero dependencies (Python 3.8+)
+- Single file implementation
